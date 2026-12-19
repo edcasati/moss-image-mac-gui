@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+moss_gui_times.json
+outputs/
+icons/
+*.command
